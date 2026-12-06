@@ -1,7 +1,7 @@
 from pathlib import Path
 
 
-ROAST = "AI agents are just interns with root access and a TED Talk vocabulary."
+ROAST = "AI agents have mastered the corporate ladder: skip the work, announce the promotion."
 
 
 def main() -> None:
